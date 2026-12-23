@@ -113,6 +113,6 @@ Project: Smart Hotel Management System
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+ If you find this project useful, feel free to explore the repository!
 
 *Developed as a hands-on learning project to strengthen Java programming and application development skills.*
